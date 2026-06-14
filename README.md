@@ -1,6 +1,6 @@
 # Hi 👋 I'm Sahil Bansode
 
-💻 Computer Science Student  
+💻 Computer Engineering Student  
 🤖 AI / ML Developer  
 🚀 Building RAG systems, MCP servers and AI applications
 

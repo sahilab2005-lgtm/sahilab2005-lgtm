@@ -1,36 +1,85 @@
-# Hi 👋 I'm Sahil Bansode
+Hi there 👋 I'm Sahil Bansode
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=00BFFF&center=false&vCenter=true&width=700&lines=Computer+Engineering+Student;AI+%26+Machine+Learning+Developer;Building+Intelligent+RAG+Systems;FastAPI+%7C+Python+%7C+LLMs+%7C+MCP;Open+Source+Learner" />
+👨‍💻 About Me
 
-💻 Computer Engineering Student  
-🤖 AI / ML Developer  
-🚀 Building RAG systems, MCP servers and AI applications
+🎓 B.E. Computer Engineering Student
 
-## 🔥 Current Projects
+💼 AI Intern at National Informatics Centre (NIC), Mumbai
 
-### 🤖 Akshara AI
-AI assistant using:
-- Python
-- FastAPI
-- RAG Pipeline
-- Vector Database
+🤖 Passionate about Artificial Intelligence, Retrieval-Augmented Generation (RAG), Large Language Models, and Intelligent Agents.
 
-### 📚 RAG Pipeline
-Document question-answering system using:
-- Qdrant
-- Embeddings
-- LLM
+🌱 Currently building AI systems capable of combining document intelligence with controlled web search using MCP.
 
-### 🔌 MCP Servers
-Building local AI tools with:
-- Model Context Protocol
-- Ollama
-- Python
+🚀 Featured Projects
+🧠 ProgressiveRAG AI
 
+An Adaptive Dual-Retrieval Self-Learning Intelligent Knowledge Agent.
 
-## 🛠 Tech Stack
+Features
 
-Python | FastAPI | AI | ML | Git | Docker | SQL
+📄 Dual-RAG Architecture
+🔍 Semantic Search
+📚 Qdrant Vector Database
+🤖 Ollama LLM Integration
+🌐 MCP Allowlist Domain Search
+⚡ FastAPI Backend
+💬 Streamlit Chat Interface
+👍 Feedback Collection
+🗄 PostgreSQL Knowledge Storage
 
+Tech Stack
 
-## 📊 GitHub Stats
+Python • FastAPI • Qdrant • Ollama • Sentence Transformers • CrossEncoder • PostgreSQL • MCP
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sahilab2005-lgtm&show_icons=true)
+📄 Intelligent Document Question Answering
+Semantic Search
+Context Retrieval
+PDF Knowledge Base
+Embeddings
+Reranking
+🔌 MCP Search Server
+
+A custom Model Context Protocol server that performs secure allowlist-based web searches using DuckDuckGo, BeautifulSoup, and domain validation.
+
+💻 Tech Stack
+Languages
+
+AI & Machine Learning
+Large Language Models (LLMs)
+Retrieval-Augmented Generation (RAG)
+Sentence Transformers
+CrossEncoder Reranking
+Semantic Search
+Embeddings
+Backend
+FastAPI
+REST APIs
+Pydantic
+Uvicorn
+Databases
+PostgreSQL
+Qdrant
+Tools
+Git
+GitHub
+Docker
+Postman
+VS Code
+Jira
+Frontend
+Streamlit
+HTML
+CSS
+JavaScript
+📈 GitHub Stats
+
+🏆 Current Focus
+🚀 Retrieval-Augmented Generation (RAG)
+🤖 Large Language Models
+🔌 Model Context Protocol (MCP)
+🧠 AI Agents
+📚 Vector Databases
+⚡ FastAPI
+☁️ AI Backend Systems
+📫 Connect with Me
+GitHub: https://github.com/sahilab2005-lgtm
